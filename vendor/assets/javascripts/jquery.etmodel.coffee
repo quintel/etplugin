@@ -368,7 +368,7 @@ class root.ApiGateway
 
 
   # resets all slider settings also the ones from a preset scenario.
-  # keeps area_code, end_year, use_fce and peak_load settings
+  # keeps area_code, end_year and peak_load settings
   #
   resetScenario: ({success, error}) ->
     success_callback = (data, textStatus, jqXHR) ->
@@ -496,7 +496,7 @@ class root.ApiGateway
   # extracts only keys relevant for settings from hsh
   __pick_scenario_settings__: (hsh) ->
     result = {}
-    for key in ['area_code', 'end_year', 'preset_id', 'use_fce', 'source', 'scale']
+    for key in ['area_code', 'end_year', 'preset_id', 'source', 'scale']
       result[key] = hsh[key] if hsh[key]?
 
     if hsh.preset_scenario_id

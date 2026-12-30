@@ -463,7 +463,7 @@ Etmodel.ResultFormatter = class ResultFormatter {
     }
 
     // resets all slider settings also the ones from a preset scenario.
-    // keeps area_code, end_year, use_fce and peak_load settings
+    // keeps area_code, end_year and peak_load settings
     //
     resetScenario({ success, error }) {
       const success_callback = function (data, textStatus, jqXHR) {
@@ -626,7 +626,7 @@ Etmodel.ResultFormatter = class ResultFormatter {
     // extracts only keys relevant for settings from hsh
     __pick_scenario_settings__(hsh) {
       const result = {};
-      for (let key of ["area_code", "end_year", "preset_id", "use_fce", "source", "scale"]) {
+      for (let key of ["area_code", "end_year", "preset_id", "source", "scale"]) {
         if (hsh[key] != null) {
           result[key] = hsh[key];
         }
